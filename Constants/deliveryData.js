@@ -1,6 +1,6 @@
 export const deliveryHero = {
   title: "Fast & Reliable Delivery",
-  desc: "Streamline your logistics with Pakphire LLC. We ensure your inventory moves seamlessly, helping you save time and cut delivery costs.",
+  desc: "Streamline your logistics with Veylora Cargo Services LLC. We ensure your inventory moves seamlessly, helping you save time and cut delivery costs.",
     image: "/images/courier-delivery-hero.png",
   
 };

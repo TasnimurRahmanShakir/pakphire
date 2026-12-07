@@ -25,8 +25,6 @@ export default async function Page({ params }) {
   const { service } = await params;
 
   const validServices = [
-    "amazon-fba-fbm",
-    "wfs-service",
     "courier-delivery",
     "warehouse-support",
   ];

@@ -7,33 +7,27 @@ export const NAV_LINKS = [
     name: "Services",
     href: "#services",
     isDropdown: true,
-    subItems: [{
-      id: 1,
-      name: "Amazon FBA Prep & FBM",
-      href: '/services/amazon-fba-fbm'
-    },
-    {
-      id: 2,
-      name: "WFS Prep Services",
-      href: '/services/wfs-service'
-
-    },
+    subItems: [
+    // {
+    //   id: 1,
+    //   name: "Amazon FBA Prep & FBM",
+    //   href: '/services/amazon-fba-fbm'
+    // },
+    // {
+    //   id: 2,
+    //   name: "WFS Prep Services",
+    //   href: '/services/wfs-service'
+    // },
     {
       id: 3,
       name: "Courier & Delivery",
       href: '/services/courier-delivery'
-
     },
     {
-      id: 3,
+      id: 4,
       name: "Warehouse Support",
       href: '/services/warehouse-support'
-
     },
-
-
-
-
     ]
   },
   { name: "Products", href: "/products" },

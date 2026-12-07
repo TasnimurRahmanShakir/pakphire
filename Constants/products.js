@@ -43,7 +43,7 @@ export const products = [
   {
     id: 5,
     title:
-      "Pakphire Bubble Office Mailers & Padded Shipping Envelopes Businesses in Bulk",
+      "Veylora Cargo Services Bubble Office Mailers & Padded Shipping Envelopes Businesses in Bulk",
     price: 14.99,
     image: "/product/bubble-office-mailers.png", // Placeholder
     isSale: true,

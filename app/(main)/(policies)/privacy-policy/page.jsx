@@ -6,7 +6,7 @@ const PrivacyPolicy = () => {
   return (
     <PolicyLayout title="Privacy Policy" lastUpdated="30.11.2025">
       <p className="mb-6">
-        Pakphire.com (“we”, “us”, “our”) provides logistics, FBA/FBM prep, and
+        veyloracargoservices.com (“we”, “us”, “our”) provides logistics, FBA/FBM prep, and
         3PL support services for Amazon and Walmart sellers. We are committed to
         protecting your privacy. This policy explains what information we
         collect and how we use it.

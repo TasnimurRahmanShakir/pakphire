@@ -7,7 +7,7 @@ const RefundReturnPolicy = () => {
     <PolicyLayout title="Refund & Return Policy" lastUpdated="30.11.2025">
       <p className="mb-6">
         This Refund & Return Policy applies to all logistics, prep, warehousing,
-        and 3PL services provided by Pakphire.com (“we”, “us”, “our”). Because
+        and 3PL services provided by veyloracargoservices.com (“we”, “us”, “our”). Because
         we provide service-based support (not physical retail products), the
         conditions for refunds and returns differ from standard e-commerce
         policies.

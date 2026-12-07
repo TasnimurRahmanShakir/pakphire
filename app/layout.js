@@ -16,9 +16,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Pakphire | Logistics and Fulfillment Services",
+  title: "Veylora Cargo Services LLC | Logistics and Fulfillment Services",
   description:
-    "Your trusted partner for Amazon FBA Prep, FBM, WFS, and 3PL services.",
+    "Your trusted partner for Courier, Delivery, Warehouse Support, and 3PL services.",
   icons: {
     icon: "/metaLogo.png",
   },

@@ -11,7 +11,7 @@ export default function Loading() {
         <div className="relative animate-pulse">
           <Image
             src="/logo.jpg" // Ensure this file is in your public folder
-            alt="PakPhire Loading"
+            alt="Veylora Cargo Services Loading"
             width={180}
             height={60}
             className="object-contain h-16 w-auto"

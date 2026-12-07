@@ -26,7 +26,7 @@ export default function NotFound() {
                 <Link href="/">
                     <Image
                         src="/logo.jpg"
-                        alt="PakPhire Logo"
+                        alt="Veylora Cargo Services Logo"
                         width={180}
                         height={60}
                         className="h-16 w-auto object-contain"

@@ -39,7 +39,7 @@ export const sendEmail = async (
       body: JSON.stringify({
         subject: subject,
         html: htmlContent,
-        // to: "info@pakphire.com", // Handled by API default, or can be passed here
+        // to: "info@veyloracargoservices.com", // Handled by API default, or can be passed here
       }),
     });
 

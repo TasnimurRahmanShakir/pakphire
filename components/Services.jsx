@@ -12,21 +12,10 @@ export default function Services() {
   return (
     <section id="services" className="w-full bg-white relative z-10">
       <ServiceCard
-        items={amazonService}
-        align="md:flex-row"
-        image="/images/ServiceOne.jpg"
-        header={true}
-      />
-      <ServiceCard
-        items={amazonFBMService}
-        align="md:flex-row-reverse"
-        image="/images/ServiceTwo.jpg"
-        bgColor="bg-[#e3ebf5]"
-      />
-      <ServiceCard
         items={deliveryCartonService}
         align="md:flex-row"
         image="/images/ServiceThree.jpg"
+        header={true}
       />
       <ServiceCard
         items={threePLService}

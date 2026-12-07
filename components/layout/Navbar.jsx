@@ -28,7 +28,7 @@ export default function Navbar() {
                 {/* Desktop Logo */}
                 <Image
                   src="/logo.png"
-                  alt="PakPhire Logo"
+                  alt="Veylora Cargo Services Logo"
                   width={150}
                   height={50}
                   className="hidden sm:block h-12 w-auto object-contain"
@@ -37,7 +37,7 @@ export default function Navbar() {
                 {/* Mobile Logo */}
                 <Image
                   src="/metaLogo.png"
-                  alt="PakPhire Logo"
+                  alt="Veylora Cargo Services Logo"
                   width={150}
                   height={50}
                   className="block sm:hidden h-12 w-auto object-contain"

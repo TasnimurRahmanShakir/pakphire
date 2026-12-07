@@ -6,7 +6,7 @@ const items = [
   {
     id: 1,
     message:
-      "Since partnering with Pakphire, our fulfillment process has been flawless. Their team is professional, reliable, and truly understands the needs of Amazon sellers.",
+      "Since partnering with Veylora Cargo Services, our fulfillment process has been flawless. Their team is professional, reliable, and truly understands the needs of e-commerce sellers.",
     image: "/logo.jpg",
     name: "Sarah Jenkins",
     title: "CEO, Jenkins Enterprises",

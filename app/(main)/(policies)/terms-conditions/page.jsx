@@ -6,7 +6,7 @@ const TermsConditions = () => {
   return (
     <PolicyLayout title="Terms & Conditions" lastUpdated="30.11.2025">
       <p className="mb-6">
-        Welcome to Pakphire.com (“we”, “us”, “our”). By accessing or using our
+        Welcome to veyloracargoservices.com (“we”, “us”, “our”). By accessing or using our
         website and services, you agree to the following Terms & Conditions.
         Please read them carefully.
       </p>
@@ -115,7 +115,7 @@ const TermsConditions = () => {
         </ul>
         <p>
           Any insurance claims must be submitted through the respective courier
-          or carrier, not Pakphire.com.
+          or carrier, not veyloracargoservices.com.
         </p>
       </section>
 
@@ -164,7 +164,7 @@ const TermsConditions = () => {
           8. Intellectual Property
         </h2>
         <p className="mb-4">
-          All content on Pakphire.com — including text, graphics, branding, and
+          All content on veyloracargoservices.com — including text, graphics, branding, and
           design — is our property unless otherwise stated.
         </p>
         <p>You may not reproduce or distribute it without permission.</p>

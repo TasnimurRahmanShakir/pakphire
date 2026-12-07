@@ -25,7 +25,7 @@ export default function Payment() {
             <span className="font-semibold">BANK NAME:</span> CITI BANK
           </p>
           <p>
-            <span className="font-semibold">Account name :</span> Pakphire LLC
+            <span className="font-semibold">Account name :</span> Veylora Cargo Services LLC
           </p>
           <p>
             <span className="font-semibold">Account number:</span> xxxx xxxx xxxx xxxx

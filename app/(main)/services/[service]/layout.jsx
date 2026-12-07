@@ -12,7 +12,7 @@ export async function generateMetadata({ params }) {
   }
 
   return {
-    title: "Pakphire",
+    title: "Veylora Cargo Services",
     description: "Logistics and Fulfillment Services",
   };
 }

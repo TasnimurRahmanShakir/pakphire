@@ -3,7 +3,7 @@ import Image from "next/image";
 import Button from "@/components/UI/Button";
 
 export const metadata = {
-  title: "About Us | Pakphire LLC",
+  title: "About Us | Veylora Cargo Services LLC",
   description: "About Us",
 };
 
@@ -32,7 +32,7 @@ export default function AboutUs() {
       <div className="pb-12 w-full lg:w-[80%] mx-auto">
         <h1 className="text-3xl font-bold mb-4 text-center">About Us</h1>
         <p className="text-lg text-clip">
-          <span className="font-semibold">Pakphire LLC</span> is a trusted
+          <span className="font-semibold">Veylora Cargo Services LLC</span> is a trusted
           logistics and fulfillment partner dedicated to streamlining Amazon and
           Walmart operations for sellers across the USA. Our mission is simple:
           help businesses save time, cut costs, and scale effortlessly through
@@ -44,7 +44,7 @@ export default function AboutUs() {
           <span className="font-semibold">
             one-to-one dedicated representatives
           </span>
-          , Pakphire LLC is committed to delivering fast, accurate, and
+          , Veylora Cargo Services LLC is committed to delivering fast, accurate, and
           dependable solutions tailored to your business needs.
         </p>
 

@@ -137,10 +137,10 @@ export default function ContactPage() {
               <h3 className="text-xl font-semibold text-gray-900">
                 Head Office
               </h3>
-              <p className="font-medium">Pakphire LLC</p>
-              <p>Jamaica Branch</p>
-              <p>Building Number :184 -04 Hillside Avenue ,</p>
-              <p>City :- Jamaica, State : - NY, Post code :- 11432</p>
+              <p className="font-medium">Veylora Cargo Services LLC</p>
+              <p>Hillside Shipping Services</p>
+              <p>184-04 Hillside Ave,</p>
+              <p>Jamaica, NY 11432</p>
             </div>
 
             {/* Call Us */}
@@ -148,8 +148,8 @@ export default function ContactPage() {
               <h3 className="text-lg font-semibold text-gray-900">Call Us</h3>
               <div className="flex items-center gap-2 text-blue-500 font-medium">
                 <Phone className="w-5 h-5" />
-                <a href="tel:+17036091602" className="hover:underline">
-                  +1 703 609 1602
+                <a href="tel:+19296096538" className="hover:underline">
+                  +1 929-609-6538
                 </a>
               </div>
             </div>
@@ -159,11 +159,25 @@ export default function ContactPage() {
               <h3 className="text-lg font-semibold text-gray-900">
                 Send Us Email
               </h3>
-              <div className="flex items-center gap-2 text-blue-500 font-medium">
-                <Mail className="w-5 h-5" />
-                <a href="mailto:info@pakphire.com" className="hover:underline">
-                  info@pakphire.com
-                </a>
+              <div className="space-y-1">
+                <div className="flex items-center gap-2 text-blue-500 font-medium">
+                  <Mail className="w-5 h-5" />
+                  <a
+                    href="mailto:info@veyloracargoservices.com"
+                    className="hover:underline"
+                  >
+                    info@veyloracargoservices.com
+                  </a>
+                </div>
+                <div className="flex items-center gap-2 text-blue-500 font-medium">
+                  <Mail className="w-5 h-5" />
+                  <a
+                    href="mailto:support@veyloracargoservices.com"
+                    className="hover:underline"
+                  >
+                    support@veyloracargoservices.com
+                  </a>
+                </div>
               </div>
             </div>
 

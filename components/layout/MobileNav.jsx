@@ -63,7 +63,7 @@ export default function MobileNav() {
           </Link>
 
           <a
-            href="https://wa.me/+17036091602"
+            href="https://wa.me/+19296096538"
             className="flex flex-col items-center gap-1 text-gray-500 hover:text-orange-500 transition-colors"
           >
             <IoCallOutline size={24} />

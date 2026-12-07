@@ -8,11 +8,11 @@ export const serviceMetadata = {
         description: "Stop WFS rejections & fees. Pakphire provides expert Walmart Fulfillment Service prep, packaging, & shipping. Get a seamless, scalable solution. Free quote!",
     },
     "courier-delivery": {
-        title: "Courier & Delivery Services | Pakphire",
+        title: "Courier & Delivery Services | Veylora Cargo Services",
         description: "Reliable courier and delivery services for your business needs.",
     },
     "warehouse-support": {
-        title: "Warehouse Support Services | Pakphire",
+        title: "Warehouse Support Services | Veylora Cargo Services",
         description: "Comprehensive warehouse support including storage, pick & pack, and returns management.",
     },
 };
