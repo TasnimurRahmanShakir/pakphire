@@ -40,7 +40,7 @@ export default async function Page({ params }) {
           <HeroSection
             image="/images/fba-fbm.png"
             title="Scale Your Amazon Business"
-            desc="Pakphire LLC handles your FBA Prep, FBM, and 3PL needs. We save you time and reduce costs so you can focus on growth."
+            desc="Veylora Cargo Services LLC handles your FBA Prep, FBM, and 3PL needs. We save you time and reduce costs so you can focus on growth."
             buttonText="Get a Quote"
             buttonLink="/contact"
           />

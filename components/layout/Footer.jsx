@@ -49,7 +49,6 @@ export default function Footer() {
                 <p className="font-medium text-gray-800">
                   Veylora Cargo Services LLC
                 </p>
-                <p>Hillside Shipping Services</p>
                 <p>184-04 Hillside Ave,</p>
                 <p>Jamaica, NY 11432</p>
               </div>

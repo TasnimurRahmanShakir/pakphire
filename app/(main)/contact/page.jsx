@@ -138,7 +138,6 @@ export default function ContactPage() {
                 Head Office
               </h3>
               <p className="font-medium">Veylora Cargo Services LLC</p>
-              <p>Hillside Shipping Services</p>
               <p>184-04 Hillside Ave,</p>
               <p>Jamaica, NY 11432</p>
             </div>

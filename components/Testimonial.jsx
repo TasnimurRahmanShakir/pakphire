@@ -1,5 +1,4 @@
 import React from "react";
-import Image from "next/image";
 import SectionHeading from "./UI/SectionHeading";
 
 const items = [
@@ -50,13 +49,12 @@ export default function Testimonial() {
 
               <div className="flex flex-col items-center gap-3">
                 <div className="p-[3px] rounded-full bg-linear-to-tr from-cyan-400 via-blue-500 to-purple-500 shadow-sm">
-                  <Image
-                    src={item.image}
-                    alt={item.name}
-                    width={48}
-                    height={48}
-                    className="rounded-full bg-white h-16 w-16 object-cover border-2 border-white"
-                  />
+                  <div className="rounded-full bg-white h-16 w-16 flex items-center justify-center border-2 border-white text-gray-800 font-bold text-lg">
+                    {item.name
+                      .split(" ")
+                      .map((n) => n[0])
+                      .join("")}
+                  </div>
                 </div>
 
                 <div>

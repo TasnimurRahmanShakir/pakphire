@@ -1,5 +1,3 @@
-import Image from "next/image";
-
 export default function Loading() {
   return (
     <div className="min-h-screen w-full flex flex-col items-center justify-center bg-white z-50">
@@ -7,16 +5,11 @@ export default function Loading() {
         {/* Animated Outer Ring (Brand Colors) */}
         <div className="absolute inset-0 -m-8 rounded-full border-4 border-transparent border-t-blue-900 border-r-red-600 border-b-orange-500 animate-spin opacity-20"></div>
 
-        {/* Logo Container with Pulse */}
+        {/* Brand Name with Pulse */}
         <div className="relative animate-pulse">
-          <Image
-            src="/logo.jpg" // Ensure this file is in your public folder
-            alt="Veylora Cargo Services Loading"
-            width={180}
-            height={60}
-            className="object-contain h-16 w-auto"
-            priority
-          />
+          <span className="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900">
+            Veylora <span className="text-orange-500">Cargo Services</span>
+          </span>
         </div>
 
         {/* Loading Text */}

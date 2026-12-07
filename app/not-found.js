@@ -1,6 +1,5 @@
 'use client' 
 
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { IoArrowBack, IoHome } from "react-icons/io5";
@@ -21,16 +20,12 @@ export default function NotFound() {
     return (
         <div className="min-h-screen flex flex-col items-center justify-center bg-white text-center px-4 font-sans">
 
-            {/* Logo */}
+            {/* Brand Name */}
             <div className="mb-8">
                 <Link href="/">
-                    <Image
-                        src="/logo.jpg"
-                        alt="Veylora Cargo Services Logo"
-                        width={180}
-                        height={60}
-                        className="h-16 w-auto object-contain"
-                    />
+                    <span className="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900">
+                        Veylora <span className="text-orange-500">Cargo Services</span>
+                    </span>
                 </Link>
             </div>
 

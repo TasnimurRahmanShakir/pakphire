@@ -1,6 +1,6 @@
-# Pakphire - Logistics & Fulfillment Web Application
+# Veylora Cargo Services - Logistics & Fulfillment Web Application
 
-Welcome to the **Pakphire** web application repository. This project is a modern Next.js application designed to showcase logistics and fulfillment services, including Amazon FBA/FBM, Walmart Fulfillment Services (WFS), and courier delivery.
+Welcome to the **Veylora Cargo Services** web application repository. This project is a modern Next.js application designed to showcase logistics and fulfillment services, including courier delivery and warehouse support.
 
 ## 🚀 Features
 
