@@ -3,7 +3,7 @@ import nodemailer from "nodemailer";
 
 export async function POST(request) {
   try {
-    const { to, subject, html } = await request.json();
+    const { to, subject, html, replyTo } = await request.json();
 
     const transporter = nodemailer.createTransport({
       host: process.env.SMTP_HOST,
@@ -18,6 +18,7 @@ export async function POST(request) {
     const mailOptions = {
       from: process.env.SMTP_FROM_EMAIL || process.env.SMTP_USER,
       to: process.env.SMTP_TO_EMAIL || "info@veyloracargoservices.com",
+      ...(replyTo ? { replyTo } : {}),
       subject: subject,
       html: html,
     };
