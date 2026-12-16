@@ -2,10 +2,10 @@ import React from "react";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
 
-export default function ServiceCard({ items, align, image, bgColor = null, header = null }) {
+export default function ServiceCard({ id, items, align, image, bgColor = null, header = null }) {
 
   return (
-    <section className={cn("w-full px-4 py-15", bgColor)}>
+    <section id={id} className={cn("w-full px-4 py-15 scroll-mt-20", bgColor)}>
       <div className="container mx-auto">
         {header && (
           <h1 className="text-center w-full text-3xl font-bold mb-10 text-gray-800">

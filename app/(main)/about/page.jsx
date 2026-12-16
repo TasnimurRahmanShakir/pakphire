@@ -164,7 +164,7 @@ export default function AboutUs() {
         </div>
       </div>
 
-      <hr className="w-full h-[2px] border-[#1e388c] mx-auto lg:w-[80%] pb-10" />
+      {/* <hr className="w-full h-[2px] border-[#1e388c] mx-auto lg:w-[80%] pb-10" />
       <div>
         <h1 className="text-3xl font-bold mb-4 text-center">
           Our Management
@@ -196,7 +196,7 @@ export default function AboutUs() {
             </div>
           ))}
         </div>
-      </div>
+      </div> */}
     </section>
   );
 }

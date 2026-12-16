@@ -40,34 +40,40 @@ export default function Services() {
       </div>
 
       <ServiceCard
+        id="shipping-supplies"
         items={deliveryCartonService}
         align="md:flex-row"
         image="/images/ServiceThree.jpg"
         header={true}
       />
       <ServiceCard
+        id="design-notary"
         items={designNotaryPassportService}
         align="md:flex-row-reverse"
         image="/images/design-notary-passport.jpg"
         bgColor="bg-[#e3ebf5]"
       />
       <ServiceCard
+        id="printing-business"
         items={printingBusinessService}
         align="md:flex-row"
         image="/images/printing-business.jpg"
       />
       <ServiceCard
+        id="graphics-apparel"
         items={graphicsApparelService}
         align="md:flex-row-reverse"
         image="/images/graphics-apparel.jpg"
         bgColor="bg-[#e3ebf5]"
       />
       <ServiceCard
+        id="3pl-services"
         items={threePLService}
         align="md:flex-row"
         image="/images/ServiceFour.png"
       />
       <ServiceCard
+        id="warehouse-support-summary"
         items={warehouseSupportService}
         align="md:flex-row-reverse"
         image="/images/ServiceFive.jpg"
