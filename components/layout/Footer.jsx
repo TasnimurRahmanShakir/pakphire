@@ -17,6 +17,7 @@ import {
   FaPinterestP,
 } from "react-icons/fa";
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Footer() {
   // Common class for links to ensure consistency
@@ -38,16 +39,27 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Column 1: Contact Us */}
           <div className="space-y-6">
-            <h3 className="text-gray-900 font-bold uppercase tracking-wide relative inline-block after:content-[''] after:block after:w-10 after:h-0.5 after:bg-primary after:mt-2">
-              Contact Us
-            </h3>
+            <Link href="/" className="inline-block">
+              <Image
+                src="/logo.png"
+                alt="Hillside Shipping Services - Veylora Cargo Services LLC"
+                width={220}
+                height={48}
+                className="h-12 w-auto object-contain"
+              />
+            </Link>
+            <div>
+              <h3 className="text-gray-900 font-bold uppercase tracking-wide relative inline-block after:content-[''] after:block after:w-10 after:h-0.5 after:bg-primary after:mt-2">
+                Contact Us
+              </h3>
+            </div>
 
             {/* Address */}
             <div>
               <ContactLabel icon={<FaHome />} text="Address" />
               <div className="pl-1 mt-2 leading-relaxed">
                 <p className="font-medium text-gray-800">
-                  Veylora Cargo Services LLC
+                  Hillside Shipping Services (Veylora Cargo Services LLC)
                 </p>
                 <p>184-04 Hillside Ave,</p>
                 <p>Jamaica, NY 11432</p>
@@ -156,7 +168,7 @@ export default function Footer() {
       {/* Copyright Bar */}
       <div className="bg-[#111] text-[#999] py-6 border-t border-gray-800">
         <div className="container mx-auto px-4 text-center space-y-2">
-          <p>Copyright © 2026 • Veylora Cargo Services LLC • All Rights Reserved</p>
+          <p>Copyright © 2026 • Hillside Shipping Services | Veylora Cargo Services LLC • All Rights Reserved</p>
           <p>
             Website Design, Development & SEO Consulting Services by{" "}
             <a href="#" className="text-[#007bff] hover:underline">

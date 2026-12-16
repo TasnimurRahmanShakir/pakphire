@@ -6,10 +6,12 @@ const PrivacyPolicy = () => {
   return (
     <PolicyLayout title="Privacy Policy" lastUpdated="30.11.2025">
       <p className="mb-6">
-        veyloracargoservices.com (“we”, “us”, “our”) provides logistics, FBA/FBM prep, and
-        3PL support services for Amazon and Walmart sellers. We are committed to
-        protecting your privacy. This policy explains what information we
-        collect and how we use it.
+        veyloracargoservices.com (Hillside Shipping Services / Veylora Cargo
+        Services LLC, “we”, “us”, “our”) provides shipping, packing &amp;
+        mailing supplies, print &amp; design, passport &amp; online notary, and
+        3PL warehouse support services. We are committed to protecting your
+        privacy. This policy explains what information we collect and how we use
+        it.
       </p>
 
       <hr className="my-8 border-gray-200" />
@@ -58,7 +60,7 @@ const PrivacyPolicy = () => {
         </h2>
         <p className="mb-4">Your information is generally used to:</p>
         <ul className="list-disc pl-6 space-y-2">
-          <li>Provide FBA/FBM prep and logistics services</li>
+          <li>Provide shipping, printing, notary, passport, and 3PL logistics services</li>
           <li>Process orders, shipments, and delivery tasks</li>
           <li>Communicate service updates, notices, and support</li>
           <li>Improve operational efficiency and website performance</li>
@@ -140,8 +142,8 @@ const PrivacyPolicy = () => {
           7. Third-Party Platforms
         </h2>
         <p className="mb-4">
-          Our services may interact with Amazon, Walmart, or other third-party
-          platforms.
+          Our services may interact with third-party shipping carriers (such as
+          FedEx, UPS, and DHL) or external platforms.
         </p>
         <p>Their privacy practices are not covered by this policy.</p>
       </section>

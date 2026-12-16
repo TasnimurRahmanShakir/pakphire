@@ -3,8 +3,9 @@ import Image from "next/image";
 import Button from "@/components/UI/Button";
 
 export const metadata = {
-  title: "About Us | Veylora Cargo Services LLC",
-  description: "About Us",
+  title: "About Us | Hillside Shipping Services - Veylora Cargo Services LLC",
+  description:
+    "About Hillside Shipping Services & Veylora Cargo Services LLC — FedEx, UPS & DHL shipping, packing supplies, print & design, passport & online notary, and 3PL warehouse support.",
 };
 
 export default function AboutUs() {
@@ -32,20 +33,20 @@ export default function AboutUs() {
       <div className="pb-12 w-full lg:w-[80%] mx-auto">
         <h1 className="text-3xl font-bold mb-4 text-center">About Us</h1>
         <p className="text-lg text-clip">
-          <span className="font-semibold">Veylora Cargo Services LLC</span> is a trusted
-          logistics and fulfillment partner dedicated to streamlining Amazon and
-          Walmart operations for sellers across the USA. Our mission is simple:
-          help businesses save time, cut costs, and scale effortlessly through
-          reliable, end-to-end support. <br />
-          <br /> From FBA prep to FBM order handling, delivery, carton
-          management, and full 3PL services, we ensure your eCommerce workflow
-          runs smoothly—every step of the way. Backed by a skilled team,{" "}
-          <span className="font-semibold">24/7 customer support</span>, and{" "}
           <span className="font-semibold">
-            one-to-one dedicated representatives
-          </span>
-          , Veylora Cargo Services LLC is committed to delivering fast, accurate, and
-          dependable solutions tailored to your business needs.
+            Hillside Shipping Services (Veylora Cargo Services LLC)
+          </span>{" "}
+          is your trusted one-stop shipping, printing, business, and 3PL
+          logistics center in Jamaica, NY. Our mission is simple: help
+          individuals and businesses save time, cut costs, and get everything
+          done smoothly under one roof. <br />
+          <br /> From authorized{" "}
+          <span className="font-semibold">FedEx, UPS, and DHL</span> shipping,
+          packing &amp; mailing supplies, passport services, and online notary to
+          custom design, document printing, banners, signs, specialty graphics,
+          custom apparel, and full 3PL warehouse support, we deliver fast,
+          accurate, and dependable service backed by{" "}
+          <span className="font-semibold">dedicated customer support</span>.
         </p>
 
         {/* <Button
@@ -105,7 +106,7 @@ export default function AboutUs() {
                     </svg>
                   </span>
                   <span className="text-lg text-gray-700">
-                    Product label support
+                    Passport Services &amp; Online Notary
                   </span>
                 </li>
                 <li className="flex items-start">
@@ -125,7 +126,7 @@ export default function AboutUs() {
                     </svg>
                   </span>
                   <span className="text-lg text-gray-700">
-                    Brand approval assistance
+                    Design, Document Printing, Banners, Signs &amp; Custom Apparel
                   </span>
                 </li>
                 <li className="flex items-start">
@@ -145,10 +146,7 @@ export default function AboutUs() {
                     </svg>
                   </span>
                   <span className="text-lg text-gray-700">
-                    Product buying support <br />
-                    <span className="text-sm text-gray-500">
-                      (Walmart → Amazon, & Amazon → other marketplaces)
-                    </span>
+                    Packing, Mailing Supplies &amp; 3PL Warehouse Support
                   </span>
                 </li>
               </ul>
@@ -158,8 +156,8 @@ export default function AboutUs() {
                 We work closely with trusted carriers, including{" "}
                 <span className="font-bold text-[#1e388c]">FedEx</span>,{" "}
                 <span className="font-bold text-[#1e388c]">UPS</span>, and{" "}
-                <span className="font-bold text-[#1e388c]">USPS</span>, to
-                guarantee reliability and nationwide coverage.
+                <span className="font-bold text-[#1e388c]">DHL</span>, to
+                guarantee reliability and worldwide coverage.
               </p>
             </div>
           </div>

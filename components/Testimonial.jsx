@@ -5,16 +5,16 @@ const items = [
   {
     id: 1,
     message:
-      "Since partnering with Veylora Cargo Services, our fulfillment process has been flawless. Their team is professional, reliable, and truly understands the needs of e-commerce sellers.",
-    image: "/logo.jpg",
+      "Hillside Shipping Services (Veylora Cargo Services) handles all our FedEx, UPS, and DHL shipments plus our business cards and marketing prints. Fast, reliable, and always professional.",
+    image: "/logo.png",
     name: "Sarah Jenkins",
     title: "CEO, Jenkins Enterprises",
   },
   {
     id: 2,
     message:
-      "Their 3PL services have allowed us to scale our business without the headaches of managing logistics. Highly recommend their dedicated support team!",
-    image: "/logo.jpg",
+      "From online notary and passport services to 3PL warehouse support, their team takes care of everything under one roof. Highly recommend their dedicated support!",
+    image: "/logo.png",
     name: "Mark Thompson",
     title: "Operations Lead, ScaleUp Inc.",
   },

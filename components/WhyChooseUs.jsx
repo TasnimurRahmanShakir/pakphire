@@ -6,7 +6,7 @@ const items = [
   {
     id: 1,
     title: "Experienced Team",
-    desc: "Years of expertise in Amazon logistics and fulfillment.",
+    desc: "Expertise in FedEx, UPS & DHL shipping, print production, notary, and 3PL logistics.",
   },
   {
     id: 2,

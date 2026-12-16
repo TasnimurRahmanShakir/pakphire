@@ -2,22 +2,21 @@ export const howItWorks = [
     {
         id: 1,
         title: 'Consultation',
-        desc: 'We assess your needs and create a customized plan.'
+        desc: 'Tell us your shipping, printing, notary, or 3PL warehouse needs.'
     },
     {
         id: 2,
-        title: 'Onboarding',
-        desc: 'Seamless integration with your Amazon seller account.'
+        title: 'Preparation & Design',
+        desc: 'We pack, print, design, or notarize your items with precision.'
     },
     {
         id: 3,
-        title: 'Execution',
-        desc: 'We handle everything from prep to delivery.'
+        title: 'Execution & Dispatch',
+        desc: 'Seamless shipping via FedEx, UPS, DHL, or full 3PL fulfillment.'
     },
     {
         id: 4,
-        title: 'Support',
-        desc: 'Ongoing assistance to ensure your success.'
+        title: 'Ongoing Support',
+        desc: 'Dedicated assistance for your personal and business needs.'
     }
-
 ]

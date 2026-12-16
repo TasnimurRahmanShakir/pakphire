@@ -21,8 +21,8 @@ export default function Home() {
         <div className="absolute inset-0 bg-black/60"></div>
       </div>
       <HeroSection
-        title="Empowering Your E-commerce Growth"
-        desc="Globally trusted logistics partner for FBA Prep, FBM, WFS, and 3PL. We handle the complexities of fulfillment while you focus on building your brand."
+        title="Hillside Shipping Services"
+        desc="Powered by Veylora Cargo Services LLC — Authorized FedEx, UPS & DHL Shipping, Packing & Mailing Supplies, Passport & Online Notary, Design, Printing, and 3PL Warehouse Support."
         buttonText="Get Your Custom Quote"
         buttonLink="/contact"
       />

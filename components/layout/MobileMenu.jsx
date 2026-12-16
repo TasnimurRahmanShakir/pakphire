@@ -10,6 +10,7 @@ import {
 import { NAV_LINKS } from "@/Constants/NavItems";
 import { cn } from "@/lib/utils";
 import Link from "next/link";
+import Image from "next/image";
 
 export default function MobileMenu({ open, close }) {
   const menuRef = useRef();
@@ -50,11 +51,17 @@ export default function MobileMenu({ open, close }) {
         )}
       >
         {/* Header */}
-        <div className="flex items-center justify-between px-4 py-4 border-b border-gray-100 bg-orange-500 text-white">
-          <span className="font-bold text-lg">Menu</span>
+        <div className="flex items-center justify-between px-4 py-3 border-b border-gray-200 bg-white text-gray-900">
+          <Image
+            src="/logo.png"
+            alt="Hillside Shipping Services"
+            width={170}
+            height={38}
+            className="h-9 w-auto object-contain"
+          />
           <button
             onClick={close}
-            className="p-1 rounded-full hover:bg-white/20 transition-colors"
+            className="p-1 rounded-full hover:bg-gray-100 transition-colors text-gray-700"
           >
             <IoClose size={24} />
           </button>

@@ -18,9 +18,9 @@ const TermsConditions = () => {
           1. Use of Our Services
         </h2>
         <p className="mb-4">
-          Our services are intended for Amazon/Walmart sellers and businesses
-          needing logistics support, including FBA/FBM prep, warehousing,
-          packaging, and delivery coordination.
+          Our services are intended for individuals and businesses needing
+          shipping (FedEx, UPS, DHL), packing &amp; mailing supplies, design &amp;
+          printing, passport &amp; online notary, and 3PL warehouse support.
         </p>
         <p>
           You agree to use our services only for lawful business purposes and in
@@ -42,7 +42,7 @@ const TermsConditions = () => {
         <ul className="list-disc pl-6 mb-4 space-y-2">
           <li>Ensuring the information you share is correct</li>
           <li>Keeping login credentials secure (if applicable)</li>
-          <li>Complying with all marketplace rules (Amazon, Walmart, etc.)</li>
+          <li>Complying with all applicable carrier, shipping, and legal requirements</li>
         </ul>
         <p>
           We are not responsible for losses caused by inaccurate or incomplete
@@ -58,11 +58,11 @@ const TermsConditions = () => {
         </h2>
         <p className="mb-4">Our services may include:</p>
         <ul className="list-disc pl-6 mb-4 space-y-2">
-          <li>FBA/FBM prep</li>
-          <li>Labeling, repackaging, bundling</li>
-          <li>Inspection (visual only, unless otherwise agreed)</li>
-          <li>Shipment coordination</li>
-          <li>3PL storage and handling</li>
+          <li>FedEx, UPS &amp; DHL shipping, packing &amp; mailing supplies</li>
+          <li>Design, document printing, banners, signs &amp; custom apparel</li>
+          <li>Passport services &amp; online notary</li>
+          <li>Shipment coordination &amp; delivery</li>
+          <li>3PL warehouse storage and handling</li>
         </ul>
         <p className="mb-4">
           Details of each service depend on the agreement between you and us.
@@ -109,8 +109,8 @@ const TermsConditions = () => {
             marketplace issues.
           </li>
           <li>
-            You are responsible for ensuring your products comply with
-            Amazon/Walmart requirements.
+            You are responsible for ensuring your shipments comply with
+            applicable carrier and legal requirements.
           </li>
         </ul>
         <p>
@@ -127,7 +127,7 @@ const TermsConditions = () => {
         </h2>
         <p className="mb-4">
           We may refuse to handle items that are illegal, restricted, hazardous,
-          or prohibited by Amazon/Walmart or by local laws.
+          or prohibited by shipping carriers or by local laws.
         </p>
         <p>
           If such items are submitted, we may terminate service immediately.
@@ -177,8 +177,8 @@ const TermsConditions = () => {
           9. Third-Party Links & Platforms
         </h2>
         <p className="mb-4">
-          Our services may involve third-party platforms such as Amazon,
-          Walmart, or courier companies.
+          Our services may involve third-party shipping carriers such as FedEx,
+          UPS, DHL, or other partners.
         </p>
         <p className="mb-4">
           We do not control or endorse their content, policies, or services.

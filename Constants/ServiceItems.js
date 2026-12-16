@@ -1,129 +1,159 @@
-export const amazonService = [
-    {
-        id: 1,
-        title: "Amazon FBA Prep Services",
-        desc: "Ensure your products are Amazon-ready with our expert FBA prep services. We handle:",
-        services: [
-            {
-                id: 1,
-                heading: "Labeling",
-                desc: "Compliant with Amazon’s strict requirements.",
-            },
-            {
-                id: 2,
-                heading: "Polybagging & Bubble Wrapping",
-                desc: "Protect your products during transit.",
-            },
-            {
-                id: 3,
-                heading: "Bundling & Kitting",
-                desc: "Create ready-to-sell product bundles.",
-            },
-            {
-                id: 4,
-                heading: "Inspection & Quality Control",
-                desc: "Guarantee your products meet Amazon’s standards.",
-            }
-        ]
-    }
-];
-
-export const amazonFBMService = [
-    {
-        id: 2,
-        title: "Amazon FBM (Fulfillment by Merchant) Support",
-        desc: "Take control of your fulfillment process with our FBM support. We provide:",
-        services: [
-            {
-                id: 1,
-                heading: "Order Processing",
-                desc: "Fast and accurate order fulfillment.",
-            },
-            {
-                id: 2,
-                heading: "Shipping & Tracking",
-                desc: "Reliable delivery with real-time tracking.",
-            },
-            {
-                id: 3,
-                heading: "Customer Service",
-                desc: "Handle returns and inquiries on your behalf.",
-            }
-        ]
-    }
-];
-
 export const deliveryCartonService = [
-    {
+  {
+    id: 1,
+    title: "Shipping, Packing & Mailing Supplies",
+    desc: "Authorized multi-carrier shipping and complete packaging solutions under one roof:",
+    services: [
+      {
+        id: 1,
+        heading: "FedEx, UPS & DHL Shipping",
+        desc: "Reliable domestic and international express, ground, and convenient drop-off services.",
+      },
+      {
+        id: 2,
+        heading: "Packing & Mailing Supplies",
+        desc: "Heavy-duty shipping boxes, poly mailers, bubble mailers, tape, and protective packaging.",
+      },
+      {
         id: 3,
-        title: "Delivery & Carton Handling",
-        desc: "From warehouse to doorstep, we’ve got you covered:",
-        services: [
-            {
-                id: 1,
-                heading: "Efficient Delivery",
-                desc: "Timely and cost-effective shipping solutions.",
-            },
-            {
-                id: 2,
-                heading: "Carton Handling",
-                desc: "Proper packaging and palletizing for safe transit.",
-            },
-            {
-                id: 3,
-                heading: "Freight Management",
-                desc: "Streamlined logistics for bulk shipments.",
-            }
-        ]
-    }
+        heading: "Carton Handling & Freight Management",
+        desc: "Proper packaging, palletizing, and streamlined logistics for bulk shipments.",
+      },
+    ],
+  },
+];
+
+export const designNotaryPassportService = [
+  {
+    id: 2,
+    title: "Design, Passport & Online Notary Services",
+    desc: "Essential personal, legal, and creative services handled quickly and professionally:",
+    services: [
+      {
+        id: 1,
+        heading: "Design Services",
+        desc: "Custom graphic design for branding, flyers, signage, invitations, and marketing materials.",
+      },
+      {
+        id: 2,
+        heading: "Passport Services",
+        desc: "Compliant passport photos and document preparation assistance for hassle-free applications.",
+      },
+      {
+        id: 3,
+        heading: "Online Notary",
+        desc: "Fast, convenient, and secure online notarization for personal and business documents.",
+      },
+    ],
+  },
+];
+
+export const printingBusinessService = [
+  {
+    id: 3,
+    title: "Document Printing & Business Essentials",
+    desc: "Crisp, professional printing and finishing solutions for everyday business needs:",
+    services: [
+      {
+        id: 1,
+        heading: "Document Printing",
+        desc: "High-speed black & white and full-color document printing, copying, and scanning.",
+      },
+      {
+        id: 2,
+        heading: "Print Finishing & Protection",
+        desc: "Laminating, binding, folding, trimming, and protective finishing for long-lasting prints.",
+      },
+      {
+        id: 3,
+        heading: "Business Essentials",
+        desc: "Business cards, letterheads, envelopes, forms, and professional office stationery.",
+      },
+      {
+        id: 4,
+        heading: "Marketing Materials",
+        desc: "Brochures, flyers, postcards, catalogs, and promotional print collateral.",
+      },
+    ],
+  },
+];
+
+export const graphicsApparelService = [
+  {
+    id: 4,
+    title: "Banners, Specialty Graphics & Custom Apparel",
+    desc: "Standout visual branding, custom gifts, and personalized apparel:",
+    services: [
+      {
+        id: 1,
+        heading: "Banners, Signs & Posters",
+        desc: "Vibrant indoor and outdoor banners, yard signs, storefront signage, and posters.",
+      },
+      {
+        id: 2,
+        heading: "Specialty Graphics",
+        desc: "Custom decals, labels, window graphics, and precision vinyl lettering.",
+      },
+      {
+        id: 3,
+        heading: "Displays, Photo & Gifts",
+        desc: "Event displays, high-resolution photo prints, and personalized photo gifts.",
+      },
+      {
+        id: 4,
+        heading: "Invitations & Custom Apparel",
+        desc: "Custom event invitations plus branded t-shirts, hoodies, and custom apparel.",
+      },
+    ],
+  },
 ];
 
 export const threePLService = [
-    {
-        id: 4,
-        title: "3PL (Third-Party Logistics) Services",
-        desc: "Scale your business with our comprehensive 3PL solutions:",
-        services: [
-            {
-                id: 1,
-                heading: "Inventory Management",
-                desc: "Real-time tracking and reporting.",
-            },
-            {
-                id: 2,
-                heading: "Warehousing",
-                desc: "Secure storage with easy access.",
-            },
-            {
-                id: 3,
-                heading: "Distribution",
-                desc: "Nationwide and international shipping options.",
-            }
-        ]
-    }
+  {
+    id: 5,
+    title: "3PL (Third-Party Logistics) Services",
+    desc: "Scale your business with our comprehensive 3PL solutions:",
+    services: [
+      {
+        id: 1,
+        heading: "Inventory Management",
+        desc: "Real-time tracking and reporting.",
+      },
+      {
+        id: 2,
+        heading: "Warehousing",
+        desc: "Secure storage with easy access.",
+      },
+      {
+        id: 3,
+        heading: "Distribution",
+        desc: "Nationwide and international shipping options.",
+      },
+    ],
+  },
 ];
 
 export const warehouseSupportService = [
-    {
-        id: 5,
-        title: "Warehouse Support",
-        desc: "Optimize your operations with our warehouse support:",
-        services: [
-            {
-                id: 1,
-                heading: "Receiving & Storage",
-                desc: "Efficient handling of incoming inventory.",
-            },
-            {
-                id: 2,
-                heading: "Pick & Pack",
-                desc: "Accurate order preparation.",
-            },
-            {
-                id: 3,
-                heading: "Returns Management",
-                desc: "Streamlined returns processing.",
-            }
-        ]
-    }
+  {
+    id: 6,
+    title: "Warehouse Support",
+    desc: "Optimize your operations with our warehouse support:",
+    services: [
+      {
+        id: 1,
+        heading: "Receiving & Storage",
+        desc: "Efficient handling of incoming inventory.",
+      },
+      {
+        id: 2,
+        heading: "Pick & Pack",
+        desc: "Accurate order preparation.",
+      },
+      {
+        id: 3,
+        heading: "Returns Management",
+        desc: "Streamlined returns processing.",
+      },
+    ],
+  },
 ];

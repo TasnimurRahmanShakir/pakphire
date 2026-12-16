@@ -58,21 +58,20 @@ const RefundReturnPolicy = () => {
 
       <section className="mb-8">
         <h2 className="text-2xl font-bold text-primary mb-4">
-          3. No Refunds for Marketplace Outcomes
+          3. No Refunds for Third-Party Carrier Outcomes
         </h2>
         <p className="mb-4">
-          Because results on Amazon, Walmart, or other platforms depend on
+          Because carrier transit times and external processing depend on
           factors we do not control, we do not offer refunds for:
         </p>
         <ul className="list-disc pl-6 mb-4 space-y-2">
-          <li>Shipment delays caused by carriers</li>
-          <li>Marketplace rejections, suppressions, or check-in delays</li>
+          <li>Shipment delays caused by carriers (FedEx, UPS, DHL, etc.)</li>
+          <li>Customs holds, carrier exceptions, or delivery delays</li>
           <li>
-            Lost, damaged, or misrouted inventory by carriers or fulfillment
-            centers
+            Lost, damaged, or misrouted packages by third-party carriers
           </li>
-          <li>Changes in marketplace rules or policies</li>
-          <li>Seller account issues</li>
+          <li>Changes in carrier rates, rules, or policies</li>
+          <li>Inaccurate recipient or shipment details provided by the client</li>
         </ul>
         <p>
           Any claims related to shipment damages must be filed directly with the
@@ -84,10 +83,10 @@ const RefundReturnPolicy = () => {
 
       <section className="mb-8">
         <h2 className="text-2xl font-bold text-primary mb-4">
-          4. Product Returns (From Amazon/Walmart)
+          4. Returned Shipments
         </h2>
         <p className="mb-4">
-          If Amazon/Walmart returns items back to our warehouse:
+          If a carrier returns a shipment back to our location or warehouse:
         </p>
         <ul className="list-disc pl-6 mb-4 space-y-2">
           <li>Standard receiving and handling fees will apply</li>

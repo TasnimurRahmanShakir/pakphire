@@ -9,6 +9,7 @@ import {
 import { NAV_LINKS } from "@/Constants/NavItems";
 import MobileNav from "./MobileNav";
 import Link from "next/link";
+import Image from "next/image";
 import { useCartData } from "@/lib/hooks/useCartData";
 
 export default function Navbar() {
@@ -21,12 +22,17 @@ export default function Navbar() {
       <nav className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm font-sans">
         <div className="container mx-auto sm:px-6">
           <div className="flex justify-between items-center h-20">
-            {/* 1. BRAND NAME */}
+            {/* 1. BRAND LOGO */}
             <div className="flex items-center cursor-pointer px-2 sm:px-0">
               <Link href="/" className="flex items-center">
-                <span className="text-lg sm:text-xl font-bold tracking-tight text-gray-900">
-                  Veylora <span className="text-orange-500">Cargo Services</span>
-                </span>
+                <Image
+                  src="/logo.png"
+                  alt="Hillside Shipping Services - Veylora Cargo Services LLC"
+                  width={220}
+                  height={48}
+                  className="h-10 sm:h-12 w-auto object-contain"
+                  priority
+                />
               </Link>
             </div>
 

@@ -4,9 +4,9 @@ import React, { useState } from "react";
 const faqItems = [
   {
     id: 1,
-    question: "What is Amazon FBA Prep?",
+    question: "What shipping carriers and services do you offer?",
     answer:
-      "FBA Prep ensures your products meet Amazon’s requirements before they’re sent to fulfillment centers. We handle labeling, packaging, and quality control.",
+      "We offer authorized FedEx, UPS, and DHL shipping along with packing & mailing supplies, passport services, online notary, custom design, document & large-format printing, custom apparel, and 3PL warehouse support.",
   },
   {
     id: 2,
